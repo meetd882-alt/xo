@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet’s Realm</title>
+    <style>
+        /* Reset and basic styling */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #fff;
+            background: linear-gradient(120deg, #0d0d0d, #1a1a1a);
+            height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Full screen section */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+            position: relative;
+        }
+
+        /* Dark overlay */
+        .hero::before {
+            content: '';
+            position: absolute;
+            top:0; left:0;
+            width:100%; height:100%;
+            background: rgba(0,0,0,0.6);
+            z-index:0;
+        }
+
+        /* Hero content */
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-size: 4em;
+            margin-bottom: 0.5em;
+            text-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+
+        p {
+            font-size: 1.5em;
+            text-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        /* Scroll down indicator */
+        .scroll-down {
+            position: absolute;
+            bottom: 40px;
+            font-size: 1.2em;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(10px); }
+            60% { transform: translateY(5px); }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Meet’s Realm</h1>
+            <p>Step into the unknown. Discover the untold.</p>
+        </div>
+        <div class="scroll-down">▼ Scroll Down ▼</div>
+    </section>
+</body>
+</html>
